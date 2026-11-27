@@ -1,0 +1,1 @@
+# PASSWORD-CRACKING-John-The-Ripper-hash-calculator
